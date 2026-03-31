@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle'
+import { feature } from '#claude-internal/bundle'
 import { isBridgeEnabled } from '../../bridge/bridgeEnabled.js'
 import type { Command } from '../../commands.js'
 

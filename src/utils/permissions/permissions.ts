@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle'
+import { feature } from '#claude-internal/bundle'
 import { APIUserAbortError } from '@anthropic-ai/sdk'
 import type { CanUseToolFn } from '../../hooks/useCanUseTool.js'
 import {

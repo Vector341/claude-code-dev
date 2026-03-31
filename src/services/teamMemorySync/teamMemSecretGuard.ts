@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle'
+import { feature } from '#claude-internal/bundle'
 
 /**
  * Check if a file write/edit to a team memory path contains secrets.

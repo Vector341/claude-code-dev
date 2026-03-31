@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle'
+import { feature } from '#claude-internal/bundle'
 import { relative } from 'path'
 import {
   getOriginalCwd,

@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle'
+import { feature } from '#claude-internal/bundle'
 
 export const MEMORY_TYPE_VALUES = [
   'User',

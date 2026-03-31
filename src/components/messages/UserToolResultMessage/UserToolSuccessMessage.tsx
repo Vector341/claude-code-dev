@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle';
+import { feature } from '#claude-internal/bundle';
 import figures from 'figures';
 import * as React from 'react';
 import { SentryErrorBoundary } from 'src/components/SentryErrorBoundary.js';

@@ -1,4 +1,4 @@
-import { feature } from 'bun:bundle';
+import { feature } from '#claude-internal/bundle';
 import * as React from 'react';
 import { useMemo } from 'react';
 import { Box } from 'src/ink.js';

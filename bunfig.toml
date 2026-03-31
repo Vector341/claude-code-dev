@@ -1,0 +1,6 @@
+# Polyfill Node net.BlockList.addAddress for Bun (e.g. @anthropic-ai/sandbox-runtime)
+preload = ["./shims/preload-bun-net.ts"]
+
+# Build-time constants: MACRO must be valid JSON (object) for MACRO.VERSION etc.
+[define]
+MACRO = "{\"VERSION\":\"999.0.0-dev\",\"BUILD_TIME\":\"\",\"VERSION_CHANGELOG\":\"\",\"FEEDBACK_CHANNEL\":\"#feedback\",\"PACKAGE_URL\":\"@anthropic-ai/claude-code\",\"NATIVE_PACKAGE_URL\":\"@anthropic-ai/claude-code\",\"ISSUES_EXPLAINER\":\"open an issue on the project tracker\"}"

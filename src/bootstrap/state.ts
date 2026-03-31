@@ -1756,3 +1756,11 @@ export function setPromptId(id: string | null): void {
   STATE.promptId = id
 }
 
+/** REPL bridge session active (ant-only state field). */
+export function isReplBridgeActive(): boolean {
+  return (
+    'replBridgeActive' in STATE &&
+    (STATE as { replBridgeActive?: boolean }).replBridgeActive === true
+  )
+}
+
